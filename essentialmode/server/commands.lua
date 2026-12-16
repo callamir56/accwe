@@ -1,0 +1,4 @@
+-- essentialmode/server/commands.lua
+-- Dastor-haye admini (aa, aduty, goto, bring, freeze, noclip, kick, fine, setjob ...) be LC_Admin montaghel shodan
+-- (LC_Admin/server.lua + LC_Admin/commands.lua). In file ba'ad az in khali mimune ta dastor-ha do bar sabt nashan.
+-- File-e ghadimi ro ba esm-e commands.lua.bak negah dar.
